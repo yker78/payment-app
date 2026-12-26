@@ -1,0 +1,21 @@
+PAYMENT APP – PWA PACKAGE
+
+Included:
+- index.html: approved Payment V3.0 screen
+- manifest.webmanifest: installable app settings
+- sw.js: offline app-shell cache
+- icons/payment-icon.svg: home-screen icon
+
+IMPORTANT:
+A Progressive Web App must be opened from a secure HTTPS website (or localhost).
+Opening index.html directly from a file manager/Acode file:// preview will not enable
+the install prompt or service worker.
+
+ANDROID INSTALL:
+1. Upload the contents of this folder to an HTTPS static host (for example GitHub Pages).
+2. Open the hosted index.html URL in Chrome on Android.
+3. Open Chrome menu (⋮) and choose "Install app" or "Add to Home screen".
+4. Launch "Payment" from the Android home screen.
+
+The PWA wrapper preserves the Payment V3.0 page and its current payment logic.
+This is a front-end demo, not a payment gateway.
