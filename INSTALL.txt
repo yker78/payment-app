@@ -1,15 +1,20 @@
-PAYMENT APP PWA V1.1
+PAYMENT APP PWA V1.2
 
-This package keeps the approved Payment V3.0 screen and adds standard PNG install icons for Android Chrome.
-
-UPLOAD/UPDATE THESE FILES AT THE ROOT OF THE EXISTING GitHub repository (replace existing files):
-- index.html
+Upload/replace these files at the ROOT of the existing GitHub repository:
+- index.html (keep the existing approved Payment V3.0 screen)
 - manifest.webmanifest
 - sw.js
+- icons/payment-icon.svg
 - icons/payment-icon-192.png
 - icons/payment-icon-512.png
 
-Keep the icons folder and its two PNG files. The old SVG icon may remain, but is no longer required.
+Keep the icons folder. Do not upload the files inside a nested extra folder.
 
-After committing, wait for GitHub Pages to publish. Open https://yker78.github.io/payment-app/ in Chrome.
-If Chrome still shows an old install status, clear the site's stored data/cache in Chrome site settings, close all tabs for the site, reopen it, and wait for the service worker to update. Then use Chrome menu > Install app.
+After GitHub Pages finishes deploying:
+1. Open the hosted payment-app URL in Chrome.
+2. Refresh the page.
+3. If it was previously added as a shortcut, remove that shortcut.
+4. In Chrome, open Settings > Site settings > All sites, select the site, and clear its stored data if the old PWA metadata remains cached.
+5. Reopen the site and check Chrome menu > Install app.
+
+The site must be HTTPS. This package does not connect to a payment gateway; it is the payment screen UI.
